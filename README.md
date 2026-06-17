@@ -1,40 +1,135 @@
-# Getting Started with Create React App
+# Collaborative Drawing App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A real-time collaborative whiteboard application that enables multiple users to draw and collaborate on a shared canvas simultaneously.
 
-## Available Scripts
+Built using React and Socket.IO, the application synchronizes drawing actions across connected users in real time, creating a seamless collaborative experience.
 
-In the project directory, you can run:
+## Live Demo
 
-### `npm start`
+Application URL: https://collaborative-drawing-app-using-react.vercel.app/
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Overview
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+This project was developed to explore real-time communication systems and understand how collaborative applications synchronize user interactions across multiple clients.
 
-### `npm test`
+The application provides a shared drawing environment where users can sketch, create diagrams, and collaborate instantly.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Why I Built This
 
-### `npm run build`
+I wanted to gain practical experience with real-time systems and learn how modern collaborative applications work behind the scenes.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Through this project, I explored:
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+* Real-time client-server communication
+* WebSocket-based event handling
+* Interactive canvas rendering
+* Full-stack application development
+* Scalable application architecture
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## Features
 
-### `npm run eject`
+* Real-time collaborative drawing
+* Multi-user synchronization
+* Smooth freehand drawing experience
+* Interactive canvas interface
+* Responsive user experience
+* Client-server architecture
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## Tech Stack
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### Frontend
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+* React.js
+* Tailwind CSS
+* Socket.IO Client
+* Rough.js
+* Perfect Freehand
+* React Icons
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### Backend
+
+* Node.js
+* Express.js
+* Socket.IO
+* CORS
+
+## Project Structure
+
+```text
+Collaborative_Drawing_App/
+│
+├── client/
+│   ├── src/
+│   ├── public/
+│   └── package.json
+│
+├── server/
+│   ├── index.js
+│   └── package.json
+│
+└── README.md
+```
+
+## Getting Started
+
+### Prerequisites
+
+Make sure the following are installed:
+
+* Node.js
+* npm
+
+### Clone the Repository
+
+```bash
+git clone https://github.com/Tammana17/Collaborative_Drawing_App_Using_React.git
+```
+
+### Start the Backend
+
+```bash
+cd server
+npm install
+npm start
+```
+
+Backend runs on:
+
+```text
+http://localhost:5000
+```
+
+### Start the Frontend
+
+```bash
+cd client
+npm install
+npm start
+```
+
+Frontend runs on:
+
+```text
+http://localhost:3000
+```
+
+## Concepts Explored
+
+* WebSockets
+* Real-Time Communication
+* Event-Driven Architecture
+* Canvas Rendering
+* Client-Server Communication
+* Interactive UI Design
+
+## Future Improvements
+
+* User authentication
+* Private collaboration rooms
+* Drawing history persistence
+* Undo and redo functionality
+* Additional drawing tools
+* Export canvas as image
+* Collaborative cursors
+
+
